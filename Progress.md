@@ -1,1 +1,2 @@
-We
+## Setup
+We set up our photoresistors in a grid using a bus board pictured below. These photoresistors are then soldered to the bus board to keep them attached. Each of these photoresistor will be connected to a multiplexer in order to get each value from the photoresistors and connect them to the limmeted number of analog pins. 
