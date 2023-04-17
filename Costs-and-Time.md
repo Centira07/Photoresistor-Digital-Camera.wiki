@@ -1,0 +1,11 @@
+## Cost
+Photoresistors- $7.39
+Multiplexors- $7.99  
+ELEGOO MEGA- $20.99
+Projector- $40.68
+Bus board- $10.20
+10K ohm resistors- $5.99
+
+Total: $93.24
+## Time spent
+4 hours coding Arduino
