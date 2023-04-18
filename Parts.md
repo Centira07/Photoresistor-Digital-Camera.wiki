@@ -8,8 +8,12 @@ This project uses 100 5528 photoresistors from HiLetgo.
 ![](https://m.media-amazon.com/images/I/51L5lnCt9ML._AC_SX679_.jpg)
 # Multiplexers
 
+![](https://m.media-amazon.com/images/I/71jZDnuR2OL._SX522_.jpg)
 # Projector
 
+![](https://i.groupme.com/1000x1333.jpeg.0db0a0a9f2474f5f90ddbc9a153487d6)
 # Button
+
+# Resistors
 
 
