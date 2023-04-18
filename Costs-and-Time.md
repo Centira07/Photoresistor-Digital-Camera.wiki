@@ -9,4 +9,7 @@
 
 Total: $93.24
 ## Time spent
-4 hours coding Arduino
+Coding- 4
+Soldering- 
+Testing- 
+Total hours: 
