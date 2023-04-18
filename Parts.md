@@ -13,7 +13,7 @@ This project uses 100 5528 photoresistors from HiLetgo.
 
 ![](https://i.groupme.com/1000x1333.jpeg.0db0a0a9f2474f5f90ddbc9a153487d6)
 # Button
-
+![](https://m.media-amazon.com/images/I/614xHno+DrL._SX522_.jpg)
 # Resistors
-
+![](https://m.media-amazon.com/images/I/5131jUXEktL._SX522_.jpg)
 
