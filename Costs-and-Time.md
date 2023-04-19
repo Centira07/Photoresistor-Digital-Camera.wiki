@@ -9,7 +9,7 @@
 
 Total: $93.24
 ## Time spent
-* Coding- 4
+* Coding- 5
 * Soldering- 2
 * Testing- 
 
