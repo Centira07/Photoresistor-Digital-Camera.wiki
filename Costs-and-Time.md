@@ -12,6 +12,6 @@ Total: $104.87
 * Coding- 6
 * Soldering- 14
 * Testing- 4
-* Building- 
+* Building- 2
 
 Total hours: 
