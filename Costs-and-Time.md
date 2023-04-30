@@ -5,9 +5,9 @@
 * Projector- $40.68
 * Bus board- $13.75
 * 10K ohm resistors- $5.99
-* Button/Wires- 11.63
+* Button/Wires- $25.67
 
-Total: $104.87
+Total: $115.91
 ## Time spent
 * Coding- 6
 * Soldering- 14
