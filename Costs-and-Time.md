@@ -11,7 +11,7 @@ Total: $115.91
 ## Time spent
 * Coding- 6
 * Soldering- 14
-* Testing- 4
+* Testing- 6
 * Building- 2
 
 Total hours: 
