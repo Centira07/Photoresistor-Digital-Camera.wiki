@@ -6,6 +6,6 @@ We set up our photoresistors in a grid using a PCB board pictured below. These p
 Somewhat explained in the circuit diagram section of this wiki each photoresistor is connected to a multiplexer in our circuit. To go more into depth about this connection our grid of multiplexers is a 8 x 12 grid. This meaning that each separate row of 8 photoresistors will be connected to a different multiplexer totaling to 12 multiplexers. 
 
 ## Testing
-We first started our testing by determining if and how each multiplexer works which lead to us figuring out where our input pins were on our muliplexers seen in the picture in the circuit diagram section of the wiki. After testing our mulitplexer 
+We first started our testing by determining if and how each multiplexer works which led to us figuring out where our input pins were on our multiplexers seen in the picture in the circuit diagram section of the wiki. After testing our multiplexer, we connected our photoresistors to each multiplexor only testing each row of 8 at a time to better find any errors.
 
 ## Full Demo
