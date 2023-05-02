@@ -9,3 +9,5 @@ The below image shows the input setups of the multiplexer we are using for this 
 Each photoresistor has two prongs that need to be connected to the circuit in different ways. The prongs do not need to be specific for each different photoresistor but instead just need to have one prong connected to a voltage source and the other connected to a 10 Kohm resistor connected to ground and then a wire connected to an analog input. This connection is seen in the below picture. 
 
 In our circuit each photoresistor is connected to voltage and an input of each multiplexer seen in our complete circuit below.
+
+## Button
