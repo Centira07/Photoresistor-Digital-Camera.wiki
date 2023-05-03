@@ -17,6 +17,6 @@ We first started our testing by determining if and how each multiplexer works wh
 
 https://user-images.githubusercontent.com/123511269/235951565-98c45d82-977b-4a0f-a621-5eda16840811.MOV
 
-
+The next step to our testing is testing how different shapes are shown in the picture. 
 
 ## Full Demo
