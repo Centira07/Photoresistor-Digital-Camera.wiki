@@ -7,7 +7,7 @@ Somewhat explained above and in the circuit diagram section of this wiki each ph
 
 ![IMG-4758](https://user-images.githubusercontent.com/123511269/235951979-c151443c-1e4c-4757-aeb6-8eb49004a092.jpg)
 
-Pictured below is how each photoresistor is connected to the circuit itself
+Pictured below is how each photoresistor is connected to the circuit itself. Each photoresistor is connected to the voltage source of 5v across the circuit and to one of the 12 multiplexers.
 
 ![IMG-4760](https://user-images.githubusercontent.com/123511269/235952240-000b00e5-c227-49f2-aa80-4d0b6ec649be.jpg)
 
