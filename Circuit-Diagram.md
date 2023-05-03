@@ -11,6 +11,6 @@ Each photoresistor has two prongs that need to be connected to the circuit in di
 ![image](https://user-images.githubusercontent.com/123511269/235963904-44680564-18a6-4ea6-9b3a-94e055640fc6.png)
 
 ## Button
-
+In order to be connected to the Arduino a button uses 3 of its 4 pins. A button is divided into 2 sides with one side including a connection to the voltage source an a 10 Kohm resistor that is connected to ground. The other side has one pin connected to a digital pin on the Arduino. This connection is pictured below.
 
 ![image](https://user-images.githubusercontent.com/123511269/235964607-2bae67db-c73b-4721-bbcf-031fa91a9f8f.png)
