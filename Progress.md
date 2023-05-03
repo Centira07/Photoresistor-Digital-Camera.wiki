@@ -5,7 +5,18 @@ We set up our photoresistors in a grid using a PCB board pictured below. These p
 
 Somewhat explained above and in the circuit diagram section of this wiki each photoresistor is connected to a multiplexer in our circuit. To go more into depth about this connection our grid of multiplexers is a 8 x 12 grid. This meaning that each separate row of 8 photoresistors will be connected to a different multiplexer totaling to 12 multiplexers. Each multiplexer will have a single output that is connected to an analog in on the Mega board. These outputs will cycle through each of the inputs connected to the multiplexer based on the values of s0, s1, and s2. 
 
+![IMG-4758](https://user-images.githubusercontent.com/123511269/235951979-c151443c-1e4c-4757-aeb6-8eb49004a092.jpg)
+
+Pictured below is how each photoresistor is connected to the circuit itself
+
+![IMG-4760](https://user-images.githubusercontent.com/123511269/235952240-000b00e5-c227-49f2-aa80-4d0b6ec649be.jpg)
+
+
 ## Testing
-We first started our testing by determining if and how each multiplexer works which led to us figuring out where our input pins were on our multiplexers seen in the picture in the circuit diagram section of the wiki. After testing our multiplexer, we connected our photoresistors to each multiplexor only testing each row of 8 at a time to better find any errors.
+We first started our testing by determining if and how each multiplexer works which led to us figuring out where our input pins were on our multiplexers seen in the picture in the circuit diagram section of the wiki. After testing our multiplexer, we connected our photoresistors to each multiplexor only testing each row of 8 at a time to better find any errors. Shown below is a video of testing the camera when a light is shined upon it resulting in the picture seen.
+
+https://user-images.githubusercontent.com/123511269/235951565-98c45d82-977b-4a0f-a621-5eda16840811.MOV
+
+
 
 ## Full Demo
