@@ -12,7 +12,7 @@ Total: $115.91
 Started on March 10 and ended on May 
 * Coding- 6
 * Soldering- 14
-* Testing- 6
-* Building- 2
+* Testing- 8
+* Building- 4
 
 Total hours: 
