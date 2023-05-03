@@ -3,7 +3,7 @@
 * Multiplexors- $7.99  
 * ELEGOO MEGA- $20.99
 * Projector- $40.68
-* Bus board- $13.75
+* PB board- $13.75
 * 10K ohm resistors- $5.99
 * Button/Wires- $25.67
 
