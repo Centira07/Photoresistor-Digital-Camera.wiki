@@ -8,7 +8,7 @@
 
 Total: $75.23
 ## Time spent
-Started on March 10 and ended on May 
+Started on March 10 and ended on May 5
 * Coding- 6
 * Soldering- 14
 * Testing- 10
