@@ -11,9 +11,6 @@ This project uses 96 5528 photoresistors from HiLetgo.
 This project uses 12 74HC4051 multiplexers
 
 ![](https://m.media-amazon.com/images/I/71jZDnuR2OL._SX522_.jpg)
-# Projector
-
-![](https://i.groupme.com/1000x1333.jpeg.0db0a0a9f2474f5f90ddbc9a153487d6)
 # Button
 ![](https://m.media-amazon.com/images/I/614xHno+DrL._SX522_.jpg)
 # Resistors
