@@ -1,3 +1,5 @@
+This page describes the process that was needed to complete this project including soldering the photoresistors to a PCB board, the circuit setup, the photoresistor setup, the project testing and finally the final product. 
+
 ## Setup
 We set up our photoresistors in a grid using a PCB board pictured below. These photoresistors are then soldered to the PCB board to keep them attached. Each of these photoresistor will be connected to a multiplexer in order to get each value from the photoresistors and connect them to the limited number of analog pins. Using the MEGA board, we are able to use more analog pins to take in values and allow us to add more photoresistors.
 
