@@ -11,6 +11,7 @@ This project uses 96 5528 photoresistors from HiLetgo.
 This project uses 12 74HC4051 multiplexers
 
 ![](https://m.media-amazon.com/images/I/71jZDnuR2OL._SX522_.jpg)
+This project uses 1 tact push button switch
 # Button
 ![](https://m.media-amazon.com/images/I/614xHno+DrL._SX522_.jpg)
 # Resistors
