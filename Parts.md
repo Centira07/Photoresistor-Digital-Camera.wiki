@@ -15,5 +15,6 @@ This project uses 1 tact push button switch
 # Button
 ![](https://m.media-amazon.com/images/I/614xHno+DrL._SX522_.jpg)
 # Resistors
+This project uses 96 10Kohm resistors
 ![](https://m.media-amazon.com/images/I/5131jUXEktL._SX522_.jpg)
 
