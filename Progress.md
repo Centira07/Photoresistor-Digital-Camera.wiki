@@ -17,6 +17,13 @@ We first started our testing by determining if and how each multiplexer works wh
 
 https://user-images.githubusercontent.com/123511269/235951565-98c45d82-977b-4a0f-a621-5eda16840811.MOV
 
-The next step to our testing is testing how different shapes are shown in the picture. 
+The next step to our testing is testing how different shapes are seen in the picture. The below videos show how different shapes are seen when put under the light by the camera.
+
+https://user-images.githubusercontent.com/123511269/236239387-31f98711-eda5-4d17-9d73-ba3644e4c3cc.MOV
+
+https://user-images.githubusercontent.com/123511269/236239365-86f306bc-d803-4fc1-8a0b-0e2b0f330c14.MOV
+
+https://user-images.githubusercontent.com/123511269/236239313-d0f9356e-75c3-4928-9cbd-cd6c20c2871b.MOV
 
 ## Full Demo
+The videos below will include the full completed project.
