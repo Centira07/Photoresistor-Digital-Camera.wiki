@@ -29,7 +29,8 @@ https://user-images.githubusercontent.com/123511269/236239313-d0f9356e-75c3-4928
 
 After testing the picture, a button is implemented seen in the picture and videos below.
 
+
 ## Full Demo
-The videos below will include the full completed project.
+The video below shows the completed project.
 
 https://youtu.be/B0JYBfljwwk
