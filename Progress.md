@@ -29,9 +29,7 @@ https://user-images.githubusercontent.com/123511269/236239313-d0f9356e-75c3-4928
 
 After testing the picture, a button is implemented seen in the picture and videos below.
 
-https://youtube.com/shorts/NpxeW6tf2As?feature=share
-
-
+Implementation of button: https://youtube.com/shorts/NpxeW6tf2As?feature=share
 
 https://user-images.githubusercontent.com/123511269/236582294-bd4c379b-229d-4780-a6c4-71ecbba0cad5.MOV
 
