@@ -1,3 +1,4 @@
 In the end we were able to make a basic prototype digital camera that could only take very bad quality pictures. Due to the limited number of photoresistors that were used we were only able to develop a 8 by 12 pixel picture.
 
+## Improvements
 With more time and money there are ways that this project can be improved. One way is to increase the number of photoresistors to increase the quality of the picture. For a good quality picture, it would need to be about 50 by 50 pixels. In order to do this there would need to be a total of 2,500 photoresistors to connect to the board. Since the biggest board we could find was in fact the MEGA, having 16 analog pins, the only way to this would be to also increase the number of multiplexers used. This can be done by connecting multiplexers to other multiplexers but doing this will also take longer to take said picture. 
