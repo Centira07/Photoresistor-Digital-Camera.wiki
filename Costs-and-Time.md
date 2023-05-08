@@ -8,10 +8,6 @@
 
 Total: $75.23
 ## Time spent
-Started on March 10 and ended on May 5
-* Coding- 6
-* Soldering- 14
-* Testing- 10
-* Building- 4
+A total of 34 hours was spent on this code through the processes of coding, soldering, testing, and building the final product. This project was started on March 24 and was finished on May 5. This totaling up to about 5.5 hours per week.
 
-Total hours: 
+Total hours spent: 34
