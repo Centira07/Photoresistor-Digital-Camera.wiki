@@ -19,7 +19,7 @@ We first started our testing by determining if and how each multiplexer works wh
 
 https://user-images.githubusercontent.com/123511269/235951565-98c45d82-977b-4a0f-a621-5eda16840811.MOV
 
-The next step to our testing is testing how different shapes are seen in the picture. The below videos show how different shapes are seen when put under the light by the camera.
+The next step to our testing is testing how different shapes are seen in the picture. The below videos show how each shape will show up on the camera under the light. For these videos a simple camera flashlight was used and the shapes were placed against the photoresistors.
 
 https://user-images.githubusercontent.com/123511269/236239387-31f98711-eda5-4d17-9d73-ba3644e4c3cc.MOV
 
@@ -27,7 +27,7 @@ https://user-images.githubusercontent.com/123511269/236239365-86f306bc-d803-4fc1
 
 https://user-images.githubusercontent.com/123511269/236239313-d0f9356e-75c3-4928-9cbd-cd6c20c2871b.MOV
 
-After testing the picture, a button is implemented seen in the picture and videos below.
+After testing the picture, a button is implemented seen in the picture and videos below. The button will make it so the photoresistor values are continuously being accounted for but instead only is listed once when the button is pressed. In the videos instead of a phone flashlight a normal flashlight is used to achieve a brighter light.
 
 Implementation of button: https://youtube.com/shorts/NpxeW6tf2As?feature=share
 
