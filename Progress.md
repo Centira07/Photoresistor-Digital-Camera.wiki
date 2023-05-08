@@ -37,4 +37,4 @@ https://user-images.githubusercontent.com/123511269/236582403-9c6c509b-c998-4d3b
 ## Full Demo
 The video below shows the completed project. In the video a flashlight is shined upon a cardboard outline of a circle. The photoresistors then pick up the light from the flashlight and the shadow of the circle. The python code is then run first and the button is pressed to take the picture. After the python code is ran the picture is saved as a .png file to the computer.
 
-https://youtu.be/B0JYBfljwwk
+Final Product: https://youtu.be/B0JYBfljwwk
