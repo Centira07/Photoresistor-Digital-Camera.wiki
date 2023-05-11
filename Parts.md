@@ -1,5 +1,6 @@
 # Arduino
-This project uses a ELEGOO MEGA R3 board 
+This project uses a ELEGOO MEGA R3 board.
+In our project, we need to use 12 multiplexers to gather the inputs of 98 photoresistors, so enough pins are the main reason for us to choose this board
 
 ![image](https://user-images.githubusercontent.com/123511269/232634986-e827f2b0-e79c-4379-b62a-07adca189929.png)
 # Photoresistors
